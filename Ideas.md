@@ -31,6 +31,21 @@
 * Beaglebone, RPi or similar for the main system
 * Low consumption alternative for the system endpoints (e.g., to control sensors and communicate with the main system)
 
+## Wired vs Wireless
+* Sensors/detectors 
+  * will have to be connected directly to some sort of controller, pulling their state
+  * could be wired to a low-cost/low-consumption "controller" board (e.g., based on ATMEL whatever, prototyped using Arduino)
+  * the controller board managing a set of sensors/detectors could be powered using a set of AAA batteries
+  * gathering sensors/detectors state could be done using radio communications
+    * Zigbee: http://en.wikipedia.org/wiki/ZigBee
+	  * Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
+	  * Links: 
+	    * http://www.instructables.com/id/Wireless-communication-Arduino-RF/
+	    * http://fritzing.org/projects/arduino-radio-frequency-modules
+	    * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
+	    * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
+		* https://www.sparkfun.com/pages/xbee_guide
+
 ## Alarm system VS home security system
 * an alarm would alert you if the garage door opens while alarm is on
 * a home security system would alert you..
