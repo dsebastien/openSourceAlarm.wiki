@@ -2,7 +2,7 @@
 Don't hesitate to contact us if you're interested in participating, additional neurons are always welcome :)
 
 # Mailing list
-You've got a question? Ask on our [mailing list](https://groups.google.com/forum/#!forum/ossalarm).
+You've got a question? Ask it on our [mailing list](https://groups.google.com/forum/#!forum/ossalarm).
 
 # Source files header
 The project's [license](https://github.com/dsebastien/openSourceAlarm/blob/master/LICENSE) must be added to every artefact of the project.
