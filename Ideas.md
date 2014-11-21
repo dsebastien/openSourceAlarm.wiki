@@ -3,9 +3,84 @@
 * made with _Raspberry Pi_ 
 * and its NoIR camera
 * [Pi-Pan](http://www.openelectrons.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=15) for pan and tilt
-* 
 
 # Seb's ideas
+
+## General idea
+Either a system focused on security or a general purpose home automation system.
+Depending on the chosen architecture, both might not be incompatible.
+
+## Architecture
+* central system
+  * manage all controllers (see below)
+  * manage the configuration of the whole system
+  * manage the orchestration & automation (i.e., the smart stuff :p)
+  * run a Web server
+  * expose its features through a Restful API
+    * expose all system features
+    * allow development of different clients (e.g., Web, Android, ...)
+  * expose its features through a Web-based UI
+* stand-alone controllers (wired or wireless)
+  * announces itself to the central system on startup
+    * for example: state version, supported features, list connected sensors/actuators, state battery status, ...
+  * monitor/control 1-n sensors/actuators
+  * alert the central system (e.g., state change, low battery, ...)
+  * respond to the central system requests (e.g., current state, battery state, ...)
+* plugin system
+  * extend the capabilities of the central system (e.g., gsm module)
+* configurable notification system
+  * different types: mail, sms, ...
+
+## General (high level) features
+* tag controllers and sensors (e.g., Front Door controller)
+* group controllers in zones and tag groups
+* define rules/actions/action sets for controllers, zones, groups of zones, ...
+* log history (events, gathered data, ...)
+
+## Hardware
+* central system
+  * Linux based: Beaglebone, RPi or similar platform
+  * connected to the IP network (preferably wired)
+  * main objectives: relatively small, extensible, self-contained (no external dependencies)
+  * should have a backup battery and or should be connected to an UPS
+* controllers
+  * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
+  * should use standard/easy to find battery types (e.g., AAA)
+  * should be plug and play: easy to install/configure
+  * should be well enclosed, nice to look at
+  * a set of basic controllers could be created:
+    * open/closed (e.g., for doors, windows)
+    * movement/presence detector
+    * physical switch (e.g., on/off switch)
+    * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
+    * siren
+    * ..
+  * different versions of the basic controllers could be created: wired or wireless
+
+## Wireless communications
+Gathering sensors/detectors state could be done using radio communications:
+
+* Zigbee
+  * http://en.wikipedia.org/wiki/ZigBee
+  * http://www.zigbees.com/
+  * Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
+  * Links: 
+    * http://www.instructables.com/id/Wireless-communication-Arduino-RF/
+    * http://fritzing.org/projects/arduino-radio-frequency-modules
+    * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
+    * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
+    * https://www.sparkfun.com/pages/xbee_guide
+    * http://www.ti.com/tool/CC2531EM-IOT-HOME-GATEWAY-RD?hootPostID=be0ad2f0371352201929eda2a8ee6162
+    * http://www.electronicshub.org/dtmf-controlled-home-automation-system-circuit/?utm_content=buffer96f81&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
+* RFM69
+  * http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
+  * https://electronichamsters.files.wordpress.com/2014/08/system_design.pdf
+  * https://github.com/homeautomationyay/OpenHab-RFM69
+  * Example data flow: https://electronichamsters.files.wordpress.com/2014/06/mqtt_topic_form_simple2.png
+    * Uses MQTT and Moquito
+      * http://mqtt.org/
+  * Arduino lib: https://github.com/LowPowerLab/RFM69
+
 ## Web UI to manage the system's configuration
 * initial system setup
 * secret code(s) update
@@ -18,42 +93,18 @@
 * open/close the garage door
 * HTTPS
 
-## Restful API
-* expose all system features
-* allow development of different clients (e.g., Web, Android, ..)
+## Links to check
+* OpenHAB
+  * http://www.openhab.org/features.html
+  * http://www.element14.com/community/videos/12763/l/home-automation-at-your-fingertips-with-eclipse-smarthome-and-openhab
+  * https://github.com/openhab/openhab/wiki
+* http://www.davy.preuveneers.be/publications/isami10.pdf
+* http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
+* http://en.wikipedia.org/wiki/Home_automation#Security
+* http://lifehacker.com/how-can-i-get-started-with-home-automation-510246491
+* http://en.wikipedia.org/wiki/List_of_home_automation_topics
+* http://www.smarthome.com/
 
-## Architecture
-* plugin system
-* configurable notification system
-  * different types: mail, sms, ...
-
-## Hardware
-* Beaglebone, RPi or similar for the main system
-* Low consumption alternative for the system endpoints (e.g., to control sensors and communicate with the main system)
-
-## Wired vs Wireless and power consumption
-* Sensors/detectors 
-  * will have to be connected directly to some sort of controller, pulling their state
-  * could be wired to a low-cost/low-consumption "controller" board (e.g., based on ATMEL whatever, prototyped using Arduino)
-  * the controller board managing a set of sensors/detectors could be powered using a set of AAA batteries
-  * gathering sensors/detectors state could be done using radio communications
-    * Zigbee: http://en.wikipedia.org/wiki/ZigBee
-	  * Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
-	  * Links: 
-	    * http://www.instructables.com/id/Wireless-communication-Arduino-RF/
-	    * http://fritzing.org/projects/arduino-radio-frequency-modules
-	    * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
-	    * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
-		* https://www.sparkfun.com/pages/xbee_guide
-	* push vs pull? polling and frequency?
-	
-## Alarm system VS home security system
-* an alarm would alert you if the garage door opens while alarm is on
-* a home security system would alert you..
-  * if you leave home and the garage door is still opened after X minutes (whether the alarm is on or not)
-  * in case of fire danger
-  * in case of power outage (also true for the alarm)
-  * ..
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
