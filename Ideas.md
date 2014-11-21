@@ -9,7 +9,7 @@
 ## Web UI to manage the system's configuration
 * initial system setup
 * secret code(s) update
-* detectors/sensors configuration (e.g., set names, ...)
+* detectors/sensors configuration (e.g., zones, detector names, ...)
 * alerts configuration (e.g., alert if ..)
 * timing (e.g., trigger alarm after x)
 * notifications per alert
@@ -54,3 +54,22 @@
   * in case of fire danger
   * in case of power outage (also true for the alarm)
   * ..
+
+# Laurent's ideas
+Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
+
+La partie linux embarqué serait alors responsable de la communication au niveau IP, avec pourquoi pas une interface web, envoyer un mail etc.. bref de programmer une intelligence un peu plus complexe que ce que permettra l’arduino…
+Reste à définir si l’éventuel modem GSM/GPRS et/ou la sirène est geré par l’arduino ou pas.
+
+La seule chose qui manque donc c’est un shield qui contiendra des borniers à vis pour faciliter le raccordement au capteurs et/ou sorties style alarme et des optocoupleurs pour protéger l’alarme contre les surtensions, les court jus, … En bref l’impitoyable monde extérieur ;-)
+
+Sinon premier step, définir les features minimales et celles « ce serait vraiment cool d’avoir ça ».
+
+Exemple de plateformes :
+
+http://www.seeedstudio.com/depot/Intel-Edison-for-Arduino-Preorder-p-2149.html?cPath=6_7
+http://www.seeedstudio.com/depot/86Duino-One-an-embedded-platform-based-on-Vortex86EX-SoC-p-1846.html?cPath=6_7
+
+
+Celui là est vraiment pas mal :
+http://www.seeedstudio.com/depot/86Duino-EduCake-an-allinone-embedded-platform-based-on-Vortex86EX-SoC-p-1845.html?cPath=6_7
