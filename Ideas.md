@@ -102,8 +102,10 @@ Uses MQTT and Mosquitto
   * http://mqtt.org/
   * MQTT intro: http://www-01.ibm.com/support/knowledgecenter/SS9D84_1.0.0/com.ibm.mm.tc.doc/tc00000_.htm?cp=SS9D84_1.0.0%2F0&lang=fr
 * Mosquitto: http://mosquitto.org/
-  * MQTT server
-* Other MQTT server: https://www.npmjs.org/package/mosca
+  * MQTT broker
+* Other MQTT brokers 
+  * NodeJS: https://www.npmjs.org/package/mosca
+  * Java: https://projects.eclipse.org/projects/iot.moquette
 
 To process the MQTT messages
 * we could develop a client directly in OpenHAB
@@ -166,6 +168,12 @@ Sites:
 * phant (data collection server for IoT)
   * https://www.npmjs.org/package/phant
   * http://phant.io/
+* http://www.freedomotic.com/
+  * Java back-end
+  * supports security & RBAC
+  * has a REST API
+  * abstracts the endpoints (UUIDs usage, event based, ...)
+
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
