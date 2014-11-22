@@ -45,6 +45,7 @@ Depending on the chosen architecture, both might not be incompatible.
   * should have a backup battery and or should be connected to an UPS
 * controllers
   * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
+  * example: Arduino nano for prototyping
   * should use standard/easy to find battery types (e.g., AAA)
   * should be plug and play: easy to install/configure
   * should be well enclosed, nice to look at
@@ -57,29 +58,80 @@ Depending on the chosen architecture, both might not be incompatible.
     * ..
   * different versions of the basic controllers could be created: wired or wireless
 
-## Wireless communications
+## Software Back-end
+For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
+* Wiki: https://github.com/openhab/openhab/wiki
+* Example project using OpenHAB as back-end: 
+  * http://www.element14.com/community/videos/12763/l/home-automation-at-your-fingertips-with-eclipse-smarthome-and-openhab
+  * http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
+
+## Communications
 Gathering sensors/detectors state could be done using radio communications:
 
-* Zigbee
-  * http://en.wikipedia.org/wiki/ZigBee
-  * http://www.zigbees.com/
-  * Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
-  * Links: 
-    * http://www.instructables.com/id/Wireless-communication-Arduino-RF/
-    * http://fritzing.org/projects/arduino-radio-frequency-modules
-    * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
-    * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
-    * https://www.sparkfun.com/pages/xbee_guide
-    * http://www.ti.com/tool/CC2531EM-IOT-HOME-GATEWAY-RD?hootPostID=be0ad2f0371352201929eda2a8ee6162
-    * http://www.electronicshub.org/dtmf-controlled-home-automation-system-circuit/?utm_content=buffer96f81&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
-* RFM69
-  * http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
+Zigbee
+* http://en.wikipedia.org/wiki/ZigBee
+* http://www.zigbees.com/
+* Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
+* Links: 
+  * http://www.instructables.com/id/Wireless-communication-Arduino-RF/
+  * http://fritzing.org/projects/arduino-radio-frequency-modules
+  * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
+  * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
+  * https://www.sparkfun.com/pages/xbee_guide
+  * http://www.ti.com/tool/CC2531EM-IOT-HOME-GATEWAY-RD?hootPostID=be0ad2f0371352201929eda2a8ee6162
+  * http://www.electronicshub.org/dtmf-controlled-home-automation-system-circuit/?utm_content=buffer96f81&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
+
+
+RFM69
+* 3€, longue portée, encryption (AES-128), ...
+* http://www.hoperf.cn/upload/rf/RFM69-V1.3.pdf
+* http://www.befr.ebay.be/sch/i.html?_from=R40&_sacat=0&_nkw=rfm69&LH_PrefLoc=2&_arm=1&_armm=63&_ruu=http%3A%2F%2Fwww.befr.ebay.be%2Fsch%2Fi.html%3F_from%3DR40%26_sacat%3D0%26_nkw%3Drfm69%26_arr%3D1
+* Arduino lib: https://github.com/LowPowerLab/RFM69
+* Usage on Arduino Nano: https://lowpowerlab.com/forum/index.php?topic=171.0
+
+Example data flow: 
+* Controller -> Wireless <- Gateway (e.g., Arduino w/ ethernet shield) -> MQTT broker <- MQTT client -> whatever we want
+* Links
+  * https://electronichamsters.files.wordpress.com/2014/06/mqtt_topic_form_simple2.png
   * https://electronichamsters.files.wordpress.com/2014/08/system_design.pdf
+  * http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
   * https://github.com/homeautomationyay/OpenHab-RFM69
-  * Example data flow: https://electronichamsters.files.wordpress.com/2014/06/mqtt_topic_form_simple2.png
-    * Uses MQTT and Moquito
-      * http://mqtt.org/
-  * Arduino lib: https://github.com/LowPowerLab/RFM69
+
+Uses MQTT and Mosquitto
+* MQTT: http://en.wikipedia.org/wiki/MQTT
+  * http://mqtt.org/
+  * MQTT intro: http://www-01.ibm.com/support/knowledgecenter/SS9D84_1.0.0/com.ibm.mm.tc.doc/tc00000_.htm?cp=SS9D84_1.0.0%2F0&lang=fr
+* Mosquitto: http://mosquitto.org/
+  * MQTT server
+* Other MQTT server: https://www.npmjs.org/package/mosca
+
+To process the MQTT messages
+* we could develop a client directly in OpenHAB
+  * https://github.com/openhab/openhab/wiki/MQTT-Binding
+* we could develop a client in Java
+  * https://eclipse.org/paho/clients/java/
+  * https://github.com/fusesource/mqtt-client
+* we could develop a client in NodeJS
+  * http://mcollina.github.io/mqtt_and_nodejs/
+  * MQTT.JS: https://github.com/adamvr/MQTT.js/
+  * https://www.npmjs.org/package/ponte
+  * https://www.npmjs.org/package/mqtt
+  * NodeRed supports the creation of workflows: http://nodered.org/
+  * https://www.npmjs.org/package/ascoltatori
+  * testing can be done from the browser: https://www.npmjs.org/package/mows
+* or use something else: https://github.com/mqtt/mqtt.github.io/wiki/software?id=software
+
+Why NodeJS?
+* heavily used by the IoT community
+  * ex1: https://www.npmjs.org/browse/keyword/mqtt
+  * ex2: https://www.npmjs.org/browse/keyword/iot)
+* lightweight & FAST -> ideal for low-power backend
+
+Why Java?
+* used to it
+* higher level
+* type safety
+* integration with OpenHab would be easier
 
 ## Web UI to manage the system's configuration
 * initial system setup
@@ -93,18 +145,27 @@ Gathering sensors/detectors state could be done using radio communications:
 * open/close the garage door
 * HTTPS
 
+## Parts list
+Sites:
+* Seeedstudio: http://www.seeedstudio.com
+* RS: http://uk.rs-online.com/
+
+* Central system
+* Controller
+  * Arduino nano: 30€ (http://www.seeedstudio.com/depot/Arduino-Nano-v3-p-1928.html?cPath=6_7)
+  * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
+
 ## Links to check
-* OpenHAB
-  * http://www.openhab.org/features.html
-  * http://www.element14.com/community/videos/12763/l/home-automation-at-your-fingertips-with-eclipse-smarthome-and-openhab
-  * https://github.com/openhab/openhab/wiki
 * http://www.davy.preuveneers.be/publications/isami10.pdf
-* http://www.instructables.com/id/Uber-Home-Automation/?ALLSTEPS
 * http://en.wikipedia.org/wiki/Home_automation#Security
 * http://lifehacker.com/how-can-i-get-started-with-home-automation-510246491
 * http://en.wikipedia.org/wiki/List_of_home_automation_topics
 * http://www.smarthome.com/
-
+* http://www.slideshare.net/andysc/the-house-that-twitters
+* https://www.npmjs.org/browse/keyword/iot
+* phant (data collection server for IoT)
+  * https://www.npmjs.org/package/phant
+  * http://phant.io/
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
