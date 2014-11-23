@@ -38,25 +38,32 @@ Depending on the chosen architecture, both might not be incompatible.
 * log history (events, gathered data, ...)
 
 ## Hardware
-* central system
-  * Linux based: Beaglebone, RPi or similar platform
-  * connected to the IP network (preferably wired)
-  * main objectives: relatively small, extensible, self-contained (no external dependencies)
-  * should have a backup battery and or should be connected to an UPS
-* controllers
-  * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
-  * example: Arduino nano for prototyping
+Central system
+* Linux based: Beaglebone, RPi or similar platform
+* connected to the IP network (preferably wired)
+* main objectives: relatively small, extensible, self-contained (no external dependencies)
+* should have a backup battery and or should be connected to an UPS
+
+Controllers
+* main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
+* example: Arduino nano for prototyping
   * should use standard/easy to find battery types (e.g., AAA)
   * should be plug and play: easy to install/configure
   * should be well enclosed, nice to look at
-  * a set of basic controllers could be created:
+  * a set of basic controllers could be created (wireless and/or wired):
     * open/closed (e.g., for doors, windows)
     * movement/presence detector
     * physical switch (e.g., on/off switch)
+    * alarm control module (e.g., numeric keypad w/ RFID and/or NFC) with some functions
+      * put the arm in alarm ;-)
+      * disarm
+      * auth then change pin code
+      * auth then register new RFID
+      * ...
+    * GPS tracker
     * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
     * siren
     * ..
-  * different versions of the basic controllers could be created: wired or wireless
 
 ## Software Back-end
 For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
@@ -152,10 +159,12 @@ Sites:
 * Seeedstudio: http://www.seeedstudio.com
 * RS: http://uk.rs-online.com/
 
-* Central system
-* Controller
-  * Arduino nano: 30€ (http://www.seeedstudio.com/depot/Arduino-Nano-v3-p-1928.html?cPath=6_7)
-  * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
+Central system
+* ...
+
+Controller
+* Arduino nano: 30€ (http://www.seeedstudio.com/depot/Arduino-Nano-v3-p-1928.html?cPath=6_7)
+* Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 
 ## Links to check
 * http://www.davy.preuveneers.be/publications/isami10.pdf
