@@ -109,7 +109,9 @@ RFM69HW
 * Breakout boards (to simplify prototyping)
   * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-with-module/
   * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-bare-pcb-rf-wireless-module/
-
+* Alertnative for prototyping
+  * solder SIL connectors on the RF69HW: https://www.google.be/search?q=sil+connector&tbm=isch
+  * use a simple wire for the antenna
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
 * http://www.elecrow.com/communication-c-78/rfism-c-78_122/nrf24l01-module-p-373.html
