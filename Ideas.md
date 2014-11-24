@@ -90,10 +90,11 @@ Zigbee
 
 
 RFM69HW
-* 3€, longue portée, encryption (AES-128), ...
+* 3€, long range (~400m in open air), encryption (AES-128), ...
 * Datasheet: http://www.hoperf.cn/upload/rf/RFM69-V1.3.pdf
 * http://www.befr.ebay.be/sch/i.html?_from=R40&_sacat=0&_nkw=rfm69&LH_PrefLoc=2&_arm=1&_armm=63&_ruu=http%3A%2F%2Fwww.befr.ebay.be%2Fsch%2Fi.html%3F_from%3DR40%26_sacat%3D0%26_nkw%3Drfm69%26_arr%3D1
 * Arduino lib: https://github.com/LowPowerLab/RFM69
+  * Writeup: http://lowpowerlab.com/blog/2013/06/20/rfm69-library/
 * Usage on Arduino Nano: https://lowpowerlab.com/forum/index.php?topic=171.0
 * http://www.befr.ebay.be/itm/RFM69HW-433Mhz-20dBm-HopeRF-Wireless-Transceiver-RFM69HW-433S2-/181571017312?pt=LH_DefaultDomain_0&hash=item2a4679da60
 * Usage with Arduino pro mini:
