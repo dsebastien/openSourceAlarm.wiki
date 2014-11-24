@@ -91,7 +91,7 @@ Zigbee
 
 RFM69HW
 * 3€, longue portée, encryption (AES-128), ...
-* http://www.hoperf.cn/upload/rf/RFM69-V1.3.pdf
+* Datasheet: http://www.hoperf.cn/upload/rf/RFM69-V1.3.pdf
 * http://www.befr.ebay.be/sch/i.html?_from=R40&_sacat=0&_nkw=rfm69&LH_PrefLoc=2&_arm=1&_armm=63&_ruu=http%3A%2F%2Fwww.befr.ebay.be%2Fsch%2Fi.html%3F_from%3DR40%26_sacat%3D0%26_nkw%3Drfm69%26_arr%3D1
 * Arduino lib: https://github.com/LowPowerLab/RFM69
 * Usage on Arduino Nano: https://lowpowerlab.com/forum/index.php?topic=171.0
@@ -101,6 +101,8 @@ RFM69HW
   * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
   * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
   * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
+* Arduino compatible test module: http://www.anarduino.com/miniwireless
+* Demo code: https://github.com/aanon4/RFM69/archive/master.zip
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
