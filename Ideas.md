@@ -190,6 +190,7 @@ Sites:
 * DigiKey: http://www.digikey.com/
 * RS: http://uk.rs-online.com/
 * Anarduino: http://www.anarduino.com/
+* Selectronic: https://www.selectronic.be/
 
 To buy by Seb: 
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
