@@ -106,6 +106,9 @@ RFM69HW
 * Demo code
   * https://github.com/aanon4/RFM69/archive/master.zip
   * https://github.com/LowPowerLab/RFM69/tree/master/Examples
+* Breakout boards (to simplify prototyping)
+  * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-with-module/
+  * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-bare-pcb-rf-wireless-module/
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
@@ -177,6 +180,7 @@ Sites:
 * Seeedstudio: http://www.seeedstudio.com
 * DigiKey: http://www.digikey.com/
 * RS: http://uk.rs-online.com/
+* Anarduino: http://www.anarduino.com/
 
 Central system
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
