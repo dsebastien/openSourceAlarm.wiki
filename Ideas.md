@@ -47,6 +47,7 @@ Central system
 Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
 * example: Arduino pro mini (8$)
+  * exists in 3.3V and 5V
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
@@ -190,11 +191,17 @@ Sites:
 * RS: http://uk.rs-online.com/
 * Anarduino: http://www.anarduino.com/
 
-Central system
+To buy by Seb: 
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 
-Controller
+Bought by Seb:
+
+Central system
 * ...
+
+Controller
+* Arduino Pro Mini 3.3V (7€): http://www.seeedstudio.com/depot/Arduino-Pro-Mini-328-33V8MHz-p-1442.html
+* RFM69HW 433MHz (RFM69HW-433S2) (x10) (3.42€/unit): http://www.befr.ebay.be/itm/181571017312?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
 
 ## Links to check
 * http://www.davy.preuveneers.be/publications/isami10.pdf
