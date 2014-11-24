@@ -46,24 +46,24 @@ Central system
 
 Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
-* example: Arduino nano for prototyping
-  * should use standard/easy to find battery types (e.g., AAA)
-  * should be plug and play: easy to install/configure
-  * should be well enclosed, nice to look at
-  * a set of basic controllers could be created (wireless and/or wired):
-    * open/closed (e.g., for doors, windows)
-    * movement/presence detector
-    * physical switch (e.g., on/off switch)
-    * alarm control module (e.g., numeric keypad w/ RFID and/or NFC) with some functions
-      * put the arm in alarm ;-)
-      * disarm
-      * auth then change pin code
-      * auth then register new RFID
-      * ...
-    * GPS tracker
-    * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
-    * siren
-    * ..
+* example: Arduino pro mini (8$)
+* should use standard/easy to find battery types (e.g., AAA)
+* should be plug and play: easy to install/configure
+* should be well enclosed, nice to look at
+* a set of basic controllers could be created (wireless and/or wired):
+  * open/closed (e.g., for doors, windows)
+  * movement/presence detector
+  * physical switch (e.g., on/off switch)
+  * alarm control module (e.g., numeric keypad w/ RFID and/or NFC) with some functions
+    * put the arm in alarm ;-)
+    * disarm
+    * auth then change pin code
+    * auth then register new RFID
+    * ...
+  * GPS tracker
+  * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
+  * siren
+  * ..
 
 ## Software Back-end
 For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
@@ -89,12 +89,24 @@ Zigbee
   * http://www.electronicshub.org/dtmf-controlled-home-automation-system-circuit/?utm_content=buffer96f81&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
 
 
-RFM69
+RFM69HW
 * 3€, longue portée, encryption (AES-128), ...
 * http://www.hoperf.cn/upload/rf/RFM69-V1.3.pdf
 * http://www.befr.ebay.be/sch/i.html?_from=R40&_sacat=0&_nkw=rfm69&LH_PrefLoc=2&_arm=1&_armm=63&_ruu=http%3A%2F%2Fwww.befr.ebay.be%2Fsch%2Fi.html%3F_from%3DR40%26_sacat%3D0%26_nkw%3Drfm69%26_arr%3D1
 * Arduino lib: https://github.com/LowPowerLab/RFM69
 * Usage on Arduino Nano: https://lowpowerlab.com/forum/index.php?topic=171.0
+* http://www.befr.ebay.be/itm/RFM69HW-433Mhz-20dBm-HopeRF-Wireless-Transceiver-RFM69HW-433S2-/181571017312?pt=LH_DefaultDomain_0&hash=item2a4679da60
+* Usage with Arduino pro mini:
+  * https://github.com/flok99/radio_gateway_rpi
+  * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
+  * Low-power: http://forum.arduino.cc/index.php?topic=226261.0
+
+nRF24L01
+* http://www.elecrow.com/wiki/index.php?title=Sensor_Node
+* http://www.elecrow.com/communication-c-78/rfism-c-78_122/nrf24l01-module-p-373.html
+* DevDuino (16$): http://www.elecrow.com/devduino-sensor-node-v2-atmega-328-p-1046.html
+
+
 
 Example data flow: 
 * Controller -> Wireless <- Gateway (e.g., Arduino w/ ethernet shield) -> MQTT broker <- MQTT client -> whatever we want
@@ -157,14 +169,14 @@ Why Java?
 ## Parts list
 Sites:
 * Seeedstudio: http://www.seeedstudio.com
+* DigiKey: http://www.digikey.com/
 * RS: http://uk.rs-online.com/
 
 Central system
-* ...
+* Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 
 Controller
-* Arduino nano: 30€ (http://www.seeedstudio.com/depot/Arduino-Nano-v3-p-1928.html?cPath=6_7)
-* Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
+* ...
 
 ## Links to check
 * http://www.davy.preuveneers.be/publications/isami10.pdf
