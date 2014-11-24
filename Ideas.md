@@ -195,7 +195,7 @@ Controller
   * supports security & RBAC
   * has a REST API
   * abstracts the endpoints (UUIDs usage, event based, ...)
-
+* http://www.projects.privateeyepi.com/home/home-alarm-system-project
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
