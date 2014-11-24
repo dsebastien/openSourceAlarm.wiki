@@ -102,6 +102,11 @@ RFM69HW
   * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
   * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
   * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
+  * Pushing code on the Arduino Pro Mini can be done using USB-to-TTL or FTDI
+      * http://arduino.cc/en/Guide/ArduinoProMini
+      * https://www.sparkfun.com/products/retired/8772
+      * http://www.ftdichip.com/Products/EvaluationKits/TTL-232R-3V3.htm
+    * a Bus Pirate: http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming
 * Arduino compatible test module: http://www.anarduino.com/miniwireless
 * Demo code
   * https://github.com/aanon4/RFM69/archive/master.zip
@@ -112,6 +117,7 @@ RFM69HW
 * Alertnative for prototyping
   * solder SIL connectors on the RF69HW: https://www.google.be/search?q=sil+connector&tbm=isch
   * use a simple wire for the antenna
+
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
 * http://www.elecrow.com/communication-c-78/rfism-c-78_122/nrf24l01-module-p-373.html
