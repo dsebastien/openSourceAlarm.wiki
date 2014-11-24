@@ -102,7 +102,9 @@ RFM69HW
   * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
   * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
 * Arduino compatible test module: http://www.anarduino.com/miniwireless
-* Demo code: https://github.com/aanon4/RFM69/archive/master.zip
+* Demo code
+  * https://github.com/aanon4/RFM69/archive/master.zip
+  * https://github.com/LowPowerLab/RFM69/tree/master/Examples
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
