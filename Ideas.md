@@ -99,7 +99,8 @@ RFM69HW
 * Usage with Arduino pro mini:
   * https://github.com/flok99/radio_gateway_rpi
   * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
-  * Low-power: http://forum.arduino.cc/index.php?topic=226261.0
+  * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
+  * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
