@@ -191,6 +191,8 @@ Sites:
 * RS: http://uk.rs-online.com/
 * Anarduino: http://www.anarduino.com/
 * Selectronic: https://www.selectronic.be/
+* Velleman: https://www.velleman.eu/home/?country=be&lang=fr
+* MBTronics (Brussels): http://eshop.mbtronics.com/
 
 To buy by Seb: 
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
