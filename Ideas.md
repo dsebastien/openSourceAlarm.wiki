@@ -207,6 +207,7 @@ Controller
 * RFM69HW 433MHz (RFM69HW-433S2) (x10) (3.42€/unit): http://www.befr.ebay.be/itm/181571017312?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
 
 ## Links to check
+* Projet open source interessant pour puiser des idées : http://jeedom.fr (Merci à Jean B...) pour ces conseils
 * http://www.davy.preuveneers.be/publications/isami10.pdf
 * http://en.wikipedia.org/wiki/Home_automation#Security
 * http://lifehacker.com/how-can-i-get-started-with-home-automation-510246491
