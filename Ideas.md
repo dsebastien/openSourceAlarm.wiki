@@ -210,6 +210,19 @@ Controller
 * Arduino Pro Mini 3.3V (7€): http://www.seeedstudio.com/depot/Arduino-Pro-Mini-328-33V8MHz-p-1442.html
 * RFM69HW 433MHz (RFM69HW-433S2) (x10) (3.42€/unit): http://www.befr.ebay.be/itm/181571017312?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
 
+## Controller identification
+Each controller could be identified using a guid or serial number:
+* if no identifier is defined: request one from the central system
+  * save it to the EEPROM when received
+* if an identifier is set, it is sent along with any data transmitted to the central system
+
+The identifier can be stored in the EEPROM (at a predefined location) using the following API:
+* http://arduino.cc/en/Tutorial/EEPROMWrite
+* http://arduino.cc/en/Tutorial/EEPROMRead
+
+We should decouple a controller identifier from its controlled sensors/actuators; one being its identity and the other being the set of "devices" it controls.
+
+
 ## Links to check
 
 * http://www.davy.preuveneers.be/publications/isami10.pdf
