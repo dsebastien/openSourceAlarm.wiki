@@ -44,6 +44,8 @@ Depending on the chosen architecture, both might not be incompatible.
 ## Hardware
 Central system
 * Linux based: Beaglebone, RPi or similar platform
+  * http://beagleboard.org/Products/BeagleBone%20Black
+  * http://www.youtube.com/watch?v=z6b4zlh0IrE
 * connected to the IP network (preferably wired)
 * main objectives: relatively small, extensible, self-contained (no external dependencies)
 * should have a backup battery and or should be connected to an UPS
@@ -60,7 +62,7 @@ Controllers
   * movement/presence detector
   * physical switch (e.g., on/off switch)
   * alarm control module (e.g., numeric keypad w/ RFID and/or NFC) with some functions
-    * put the arm in alarm ;-)
+    * put the 'arm' in alarm ;-)
     * disarm
     * auth then change pin code
     * auth then register new RFID
@@ -68,7 +70,7 @@ Controllers
   * GPS tracker
   * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
   * siren
-  * ..
+  * contrôleur pour volets électriques
 
 ## Software Back-end
 For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
@@ -89,10 +91,12 @@ Zigbee
   * http://fritzing.org/projects/arduino-radio-frequency-modules
   * prototyping using: http://arduino.cc/en/Main/ArduinoWirelessShield
   * http://www.digi.com/products/wireless-wired-embedded-solutions/zigbee-rf-modules/zigbee-mesh-module/xbee-zb-module
-  * https://www.sparkfun.com/pages/xbee_guide
   * http://www.ti.com/tool/CC2531EM-IOT-HOME-GATEWAY-RD?hootPostID=be0ad2f0371352201929eda2a8ee6162
   * http://www.electronicshub.org/dtmf-controlled-home-automation-system-circuit/?utm_content=buffer96f81&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
-
+  * XBee & BeagleBone: http://elinux.org/ECE497_Project:_XBee
+  * Xbee Guide: https://www.sparkfun.com/pages/xbee_guide
+  * http://www.seeedstudio.com/wiki/index.php?title=RFbee_V1.1_-_Wireless_Arduino_compatible_node
+  * http://www.seeedstudio.com/depot/rfbee-v11-wireless-arduino-compatible-node-p-614.html
 
 RFM69HW
 * 3€, long range (~400m in open air), encryption (AES-128), ...
@@ -127,8 +131,6 @@ nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
 * http://www.elecrow.com/communication-c-78/rfism-c-78_122/nrf24l01-module-p-373.html
 * DevDuino (16$): http://www.elecrow.com/devduino-sensor-node-v2-atmega-328-p-1046.html
-
-
 
 Example data flow: 
 * Controller -> Wireless <- Gateway (e.g., Arduino w/ ethernet shield) -> MQTT broker <- MQTT client -> whatever we want
@@ -179,7 +181,7 @@ Why Java?
 ## Web UI to manage the system's configuration
 * initial system setup
 * secret code(s) update
-* detectors/sensors configuration (e.g., zones, detector names, ...)
+* sensors/actuators configuration (e.g., zones, detector names, ...)
 * alerts configuration (e.g., alert if ..)
 * timing (e.g., trigger alarm after x)
 * notifications per alert
@@ -200,6 +202,7 @@ Sites:
 
 To buy by Seb: 
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
+* Bus Pirate (useful for testing/debugging): http://www.seeedstudio.com/depot/bus-pirate-v3-assembled-p-609.html?cPath=174
 
 Bought by Seb:
 
@@ -224,8 +227,8 @@ We should decouple a controller identifier from its controlled sensors/actuators
 
 
 ## Links to check
-
 * http://www.davy.preuveneers.be/publications/isami10.pdf
+* http://forum.beaglefu.com/topic/135-project-idea-beaglebone-black-home-automation-and-security/
 * http://en.wikipedia.org/wiki/Home_automation#Security
 * http://lifehacker.com/how-can-i-get-started-with-home-automation-510246491
 * http://en.wikipedia.org/wiki/List_of_home_automation_topics
@@ -241,6 +244,19 @@ We should decouple a controller identifier from its controlled sensors/actuators
   * has a REST API
   * abstracts the endpoints (UUIDs usage, event based, ...)
 * http://www.projects.privateeyepi.com/home/home-alarm-system-project
+* Ninja Blocks: http://ninjablocks.com
+* Socket.IO: http://socket.io/
+* http://www.tested.com/tech/robots/456466-know-your-arduino-guide-most-common-boards/
+* http://arduino.cc/en/Products.Compare
+* Arduino Wireless shield: http://arduino.cc/en/Main/ArduinoWirelessShield
+* Arduino Ethernet shield: http://www.instructables.com/id/Remote-Home-Automation-Example-Arduino-Etherne/
+* http://www.raywenderlich.com/38841/
+* http://www.raywenderlich.com/19781/electronics-for-iphone-developers-tutorial-create-an-arduino-traffic-light
+* http://lowpowerlab.com/blog/2013/10/02/raspberrypi-home-automation-gateway/
+* http://lowpowerlab.com/blog/2013/10/11/raspberrypi-home-automation-gateway-hardware-and-demo/
+* http://lowpowerlab.com/moteino/#whatisit
+* http://lowpowerlab.com/shop/index.php?route=product/product&product_id=57
+
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
