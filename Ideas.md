@@ -225,6 +225,13 @@ The identifier can be stored in the EEPROM (at a predefined location) using the 
 
 We should decouple a controller identifier from its controlled sensors/actuators; one being its identity and the other being the set of "devices" it controls.
 
+## Security
+Wireless home automation & security systems are usually very weak security-wise. Often, no authentication/authorization is implemented, most of the security is just security by obscurity and, at best, there is a rolling code protecting the system.
+
+Since IoT is getting bigger and bigger, protection systems are being studied. 
+The idea of a home RF firewall seems interesting: http://www.jamesbrown.me.uk/publications/content/brown13b.pdf
+
+We could imagine having a protection module, responsible for protecting the home network from outsiders :)
 
 ## Links to check
 * http://www.davy.preuveneers.be/publications/isami10.pdf
@@ -256,7 +263,6 @@ We should decouple a controller identifier from its controlled sensors/actuators
 * http://lowpowerlab.com/blog/2013/10/11/raspberrypi-home-automation-gateway-hardware-and-demo/
 * http://lowpowerlab.com/moteino/#whatisit
 * http://lowpowerlab.com/shop/index.php?route=product/product&product_id=57
-
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
