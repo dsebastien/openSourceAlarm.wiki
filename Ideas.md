@@ -54,6 +54,10 @@ Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
 * example: Arduino pro mini (8$)
   * exists in 3.3V and 5V
+* example: Moteino (Arduino compatible with RFM69HW transceiver included)
+  * easier than buying Arduino pro mini + RFM69HW separately and soldering them..
+  * fully compatible with the Arduino IDE
+  * basically we take this, add sensors/actuators and we program it using Arduino IDE and that's it :)
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
