@@ -54,7 +54,7 @@ Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
 * example: Arduino pro mini (8$)
   * exists in 3.3V and 5V
-* example: Moteino
+* example: Moteino (20€)
   * Arduino compatible with RFM69HW transceiver included
   * http://lowpowerlab.com/moteino/
   * easier than buying Arduino pro mini + RFM69HW separately and soldering them..
@@ -62,6 +62,7 @@ Controllers
   * fully compatible with the Arduino IDE
   * basically we take this, add sensors/actuators and we program it using Arduino IDE and that's it :)
   * forum: https://lowpowerlab.com/forum/index.php/board,1.0.html
+  * https://lowpowerlab.com/shop/index.php?_route_=moteinousb
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
@@ -119,7 +120,7 @@ RFM69HW
   * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
   * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
   * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
-  * Pushing code on the Arduino Pro Mini can be done using USB-to-TTL or FTDI
+  * Pushing code on the Arduino Pro Mini can be done using USB-to-TTL or an FTDI adapter
       * http://arduino.cc/en/Guide/ArduinoProMini
       * https://www.sparkfun.com/products/retired/8772
       * http://www.ftdichip.com/Products/EvaluationKits/TTL-232R-3V3.htm
