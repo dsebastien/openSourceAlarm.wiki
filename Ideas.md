@@ -36,7 +36,7 @@ Depending on the chosen architecture, both might not be incompatible.
   * different types: mail, sms, ...
 
 ## General (high level) features
-* tag controllers and sensors (e.g., Front Door controller)
+* tag controllers and sensors/actuators (e.g., Front Door controller)
 * group controllers in zones and tag groups
 * define rules/actions/action sets for controllers, zones, groups of zones, ...
 * log history (events, gathered data, ...)
@@ -54,7 +54,9 @@ Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
 * example: Arduino pro mini (8$)
   * exists in 3.3V and 5V
-* example: Moteino (Arduino compatible with RFM69HW transceiver included)
+* example: Moteino
+  * Arduino compatible with RFM69HW transceiver included
+  * http://lowpowerlab.com/moteino/
   * easier than buying Arduino pro mini + RFM69HW separately and soldering them..
   * breadboard compatible (easier for prototyping)
   * fully compatible with the Arduino IDE
