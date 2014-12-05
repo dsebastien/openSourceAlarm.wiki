@@ -61,6 +61,7 @@ Controllers
   * breadboard compatible (easier for prototyping)
   * fully compatible with the Arduino IDE
   * basically we take this, add sensors/actuators and we program it using Arduino IDE and that's it :)
+  * forum: https://lowpowerlab.com/forum/index.php/board,1.0.html
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
@@ -211,7 +212,10 @@ To buy by Seb:
 * Moteino x2
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 * Bus Pirate (useful for testing/debugging): http://www.seeedstudio.com/depot/bus-pirate-v3-assembled-p-609.html?cPath=174
-* or FTDI cable
+* or FTDI adapter
+* a ton of male headers
+* a ton of female headers
+* dupont cables
 
 Bought by Seb:
 
@@ -237,7 +241,7 @@ We should decouple a controller identifier from its controlled sensors/actuators
 ## Security
 Wireless home automation & security systems are usually very weak security-wise. Often, no authentication/authorization is implemented, most of the security is just security by obscurity and, at best, there is a rolling code protecting the system.
 
-Since IoT is getting bigger and bigger, protection systems are being studied. 
+Since IoT gaining more and more traction, protection systems are being studied. 
 The idea of a home RF firewall seems interesting: http://www.jamesbrown.me.uk/publications/content/brown13b.pdf
 
 We could imagine having a protection module, responsible for protecting the home network from outsiders :)
@@ -272,6 +276,9 @@ We could imagine having a protection module, responsible for protecting the home
 * http://lowpowerlab.com/blog/2013/10/11/raspberrypi-home-automation-gateway-hardware-and-demo/
 * http://lowpowerlab.com/moteino/#whatisit
 * http://lowpowerlab.com/shop/index.php?route=product/product&product_id=57
+* https://lowpowerlab.com/forum/index.php?topic=405.0
+* moteino projects: https://lowpowerlab.com/forum/index.php/board,4.0.html
+* moteino power saving: https://lowpowerlab.com/forum/index.php/topic,286.0.html
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
