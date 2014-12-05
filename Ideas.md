@@ -56,6 +56,7 @@ Controllers
   * exists in 3.3V and 5V
 * example: Moteino (Arduino compatible with RFM69HW transceiver included)
   * easier than buying Arduino pro mini + RFM69HW separately and soldering them..
+  * breadboard compatible (easier for prototyping)
   * fully compatible with the Arduino IDE
   * basically we take this, add sensors/actuators and we program it using Arduino IDE and that's it :)
 * should use standard/easy to find battery types (e.g., AAA)
@@ -205,8 +206,10 @@ Sites:
 * MBTronics (Brussels): http://eshop.mbtronics.com/
 
 To buy by Seb: 
+* Moteino x2
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 * Bus Pirate (useful for testing/debugging): http://www.seeedstudio.com/depot/bus-pirate-v3-assembled-p-609.html?cPath=174
+* or FTDI cable
 
 Bought by Seb:
 
