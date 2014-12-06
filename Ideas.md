@@ -63,6 +63,7 @@ Controllers
   * basically we take this, add sensors/actuators and we program it using Arduino IDE and that's it :)
   * forum: https://lowpowerlab.com/forum/index.php/board,1.0.html
   * https://lowpowerlab.com/shop/index.php?_route_=moteinousb
+* example: arduino pro micro (Arduino compatible made by Sparkfun): same as Arduino pro mini but has micro usb onboard
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
