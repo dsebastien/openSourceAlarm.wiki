@@ -55,6 +55,18 @@ Controllers
 * example: Arduino pro mini (8$)
   * exists in 3.3V and 5V
   * pinout diagram: http://www.robot-italy.net/downloads/pighixxx/ProMini.pdf
+  * Pushing code on the Arduino Pro Mini can be done using an USB-to-TTL adapter (FTDI)
+      * http://arduino.cc/en/Guide/ArduinoProMini
+      * https://www.sparkfun.com/products/retired/8772
+      * http://www.ftdichip.com/Products/EvaluationKits/TTL-232R-3V3.htm
+      * http://www.befr.ebay.be/itm/FT232RL-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port-5-5V-3-3V-/281403748632?pt=UK_Computing_Other_Computing_Networking&hash=item4184f87118
+    * another Arduino (e.g., UNO) can also act as USB-to-TTL adapter for another Arduino, as long as the AVR is removed (otherwise both will be programmed at once)
+      * http://www.instructables.com/id/Uploading-sketch-to-Arduino-Pro-Mini-using-Arduino/
+      * http://www.instructables.com/id/Arduino-Examples-2-Use-an-Arduino-as-a-FTDI-Progr/
+    * a Bus Pirate
+      * http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming
+      * for this normally the Bus Pirate needs to be put in UART bridge mode and the Arduino needs to be connected (using RX/TX/GND/Vcc and since the Bus Pirate will act as a bridge, the RX/TX (Arduino) should be connected to the RX/TX of the Bus Pirate)
+      * other tutorial: http://hintshop.ludvig.co.nz/show/buspirate-avr-programming/
 * example: Moteino (20€)
   * Arduino compatible with RFM69HW transceiver included
   * http://lowpowerlab.com/moteino/
@@ -82,6 +94,7 @@ Controllers
   * temperature/air quality/humidity/light/noise/gaz/smoke/fire/water leaks ...
   * siren
   * contrôleur pour volets électriques
+* could be interfaced with Java: http://playground.arduino.cc/Interfacing/Java
 
 ## Software Back-end
 For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
@@ -93,7 +106,7 @@ For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features
 ## Communications
 Gathering sensors/detectors state could be done using radio communications:
 
-Zigbee
+Zigbee (too much $$$)
 * http://en.wikipedia.org/wiki/ZigBee
 * http://www.zigbees.com/
 * Xbee: http://en.wikipedia.org/wiki/XBee (now supports http://en.wikipedia.org/wiki/IEEE_802.15.4)
@@ -121,16 +134,7 @@ RFM69HW
   * https://github.com/flok99/radio_gateway_rpi
   * Arduino Sketch: https://github.com/flok99/radio_gateway_rpi/blob/master/Arduino/radio_bridge.ino
   * Uses SPI: http://fr.wikipedia.org/wiki/Serial_Peripheral_Interface
-  * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0
-  * Pushing code on the Arduino Pro Mini can be done using USB-to-TTL or an FTDI adapter
-      * http://arduino.cc/en/Guide/ArduinoProMini
-      * https://www.sparkfun.com/products/retired/8772
-      * http://www.ftdichip.com/Products/EvaluationKits/TTL-232R-3V3.htm
-      * http://www.befr.ebay.be/itm/FT232RL-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port-5-5V-3-3V-/281403748632?pt=UK_Computing_Other_Computing_Networking&hash=item4184f87118
-    * a Bus Pirate
-      * http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming
-      * for this normally the Bus Pirate needs to be put in UART bridge mode and the Arduino needs to be connected using RX/TX/GND/Vcc
-* Arduino compatible test module: http://www.anarduino.com/miniwireless
+  * Power consumption optimization: http://forum.arduino.cc/index.php?topic=226261.0* Arduino compatible test module: http://www.anarduino.com/miniwireless
 * Demo code
   * https://github.com/aanon4/RFM69/archive/master.zip
   * https://github.com/LowPowerLab/RFM69/tree/master/Examples
