@@ -54,6 +54,7 @@ Controllers
 * main objectives: as small as possible, low cost & low consumption (e.g., based on ATMEL or whatever else cheap)
 * example: Arduino pro mini (8$)
   * exists in 3.3V and 5V
+  * pinout diagram: http://www.robot-italy.net/downloads/pighixxx/ProMini.pdf
 * example: Moteino (20€)
   * Arduino compatible with RFM69HW transceiver included
   * http://lowpowerlab.com/moteino/
@@ -125,7 +126,10 @@ RFM69HW
       * http://arduino.cc/en/Guide/ArduinoProMini
       * https://www.sparkfun.com/products/retired/8772
       * http://www.ftdichip.com/Products/EvaluationKits/TTL-232R-3V3.htm
-    * a Bus Pirate: http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming
+      * http://www.befr.ebay.be/itm/FT232RL-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port-5-5V-3-3V-/281403748632?pt=UK_Computing_Other_Computing_Networking&hash=item4184f87118
+    * a Bus Pirate
+      * http://dangerousprototypes.com/docs/Bus_Pirate_AVR_Programming
+      * for this normally the Bus Pirate needs to be put in UART bridge mode and the Arduino needs to be connected using RX/TX/GND/Vcc
 * Arduino compatible test module: http://www.anarduino.com/miniwireless
 * Demo code
   * https://github.com/aanon4/RFM69/archive/master.zip
