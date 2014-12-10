@@ -217,7 +217,7 @@ Sites:
 * Selectronic: https://www.selectronic.be/
 * Velleman: https://www.velleman.eu/home/?country=be&lang=fr
 * MBTronics (Brussels): http://eshop.mbtronics.com/
-
+* Hobby electronics: http://hobbycomponents.com/
 To buy by Seb: 
 * Moteino x2
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
@@ -235,6 +235,7 @@ Central system
 Controller
 * Arduino Pro Mini 3.3V (7€): http://www.seeedstudio.com/depot/Arduino-Pro-Mini-328-33V8MHz-p-1442.html
 * RFM69HW 433MHz (RFM69HW-433S2) (x10) (3.42€/unit): http://www.befr.ebay.be/itm/181571017312?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
+
 
 ## Controller identification
 Each controller could be identified using a guid or serial number:
