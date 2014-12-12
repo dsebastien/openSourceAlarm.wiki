@@ -43,7 +43,8 @@ Depending on the chosen architecture, both might not be incompatible.
 
 ## Hardware
 Central system
-* Linux based: Beaglebone, RPi or similar platform
+* Linux/ARM based: ODroid, Beaglebone, RPi or similar platform
+  * http://liliputing.com/2014/12/odroid-c1-35-quad-core-single-board-androidlinux-pc.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+Liliputing+%28Liliputing%29
   * http://beagleboard.org/Products/BeagleBone%20Black
   * http://www.youtube.com/watch?v=z6b4zlh0IrE
 * connected to the IP network (preferably wired)
@@ -218,6 +219,7 @@ Sites:
 * Velleman: https://www.velleman.eu/home/?country=be&lang=fr
 * MBTronics (Brussels): http://eshop.mbtronics.com/
 * Hobby electronics: http://hobbycomponents.com/
+
 To buy by Seb: 
 * Moteino x2
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
