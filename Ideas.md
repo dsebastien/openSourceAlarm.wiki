@@ -7,6 +7,12 @@
 * made with _Raspberry Pi_ 
 * and its NoIR camera
 * [Pi-Pan](http://www.openelectrons.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=15) for pan and tilt
+* Refrences :  http://www.sonsoftone.com/?page_id=287
+
+## Power Over Ethernet
+* Via a PoE splitter : simple but not well integrated [example1](http://www.savagehomeautomation.com/projects/raspberry-pi-power-up-using-poe-power-over-ethernet.html)
+* Via a homemade board : cheap but not well integrated [example1](http://www.instructables.com/id/PiPoE-powering-a-Raspberry-Pi-over-Ethernet/)
+* Via a dedicated board : expensive but well integrated [Xtronix Adapter PCB](http://www.xtronix.net/datasheets/Raspberry_Pi_PoE_650-9001_User_Manual_Rev_4.pdf) +/-70€ [NoName](http://www.ebay.co.uk/itm/Raspberry-Pi-compatible-Power-over-Ethernet-PoE-adaptor-Real-Time-Clock-/201117603587?) +/- 60€
 
 # Seb's ideas
 
