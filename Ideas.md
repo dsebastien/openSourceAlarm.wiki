@@ -230,10 +230,6 @@ To buy by Seb:
 * Moteino x2
 * Beaglebone Black: 45€ (http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7753805/)
 * Bus Pirate (useful for testing/debugging): http://www.seeedstudio.com/depot/bus-pirate-v3-assembled-p-609.html?cPath=174
-* or FTDI adapter
-* a ton of male headers
-* a ton of female headers
-* dupont cables
 
 Bought by Seb:
 
@@ -244,6 +240,11 @@ Controller
 * Arduino Pro Mini 3.3V (7€): http://www.seeedstudio.com/depot/Arduino-Pro-Mini-328-33V8MHz-p-1442.html
 * RFM69HW 433MHz (RFM69HW-433S2) (x10) (3.42€/unit): http://www.befr.ebay.be/itm/181571017312?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
 
+Other
+* FTDI adapter (USB to serial): http://www.befr.ebay.be/itm/281403748632?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649
+* a ton of male headers
+* a ton of female headers
+* dupont cables
 
 ## Controller identification
 Each controller could be identified using a guid or serial number:
