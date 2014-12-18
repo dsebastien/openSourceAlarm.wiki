@@ -266,6 +266,9 @@ The idea of a home RF firewall seems interesting: http://www.jamesbrown.me.uk/pu
 
 We could imagine having a protection module, responsible for protecting the home network from outsiders :)
 
+## Documentation
+* the project's electronic parts can be documented using Fritzing: http://fritzing.org/
+
 ## Links to check
 * http://www.davy.preuveneers.be/publications/isami10.pdf
 * http://forum.beaglefu.com/topic/135-project-idea-beaglebone-black-home-automation-and-security/
