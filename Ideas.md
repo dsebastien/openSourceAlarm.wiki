@@ -225,6 +225,7 @@ Sites:
 * Velleman: https://www.velleman.eu/home/?country=be&lang=fr
 * MBTronics (Brussels): http://eshop.mbtronics.com/
 * Hobby electronics: http://hobbycomponents.com/
+* Cotubex: http://www.cotubex.be/electronics
 
 To buy by Seb: 
 * Moteino x2
