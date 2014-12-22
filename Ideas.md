@@ -223,6 +223,7 @@ Sites:
 * Anarduino: http://www.anarduino.com/
 * Selectronic: https://www.selectronic.be/
 * Velleman: https://www.velleman.eu/home/?country=be&lang=fr
+* Mantec (Namur) (have all the Velleman catalog parts): http://mantec.be/
 * MBTronics (Brussels): http://eshop.mbtronics.com/
 * Hobby electronics: http://hobbycomponents.com/
 * Cotubex: http://www.cotubex.be/electronics
