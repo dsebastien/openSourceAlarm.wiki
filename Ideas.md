@@ -84,6 +84,7 @@ Controllers
   * forum: https://lowpowerlab.com/forum/index.php/board,1.0.html
   * https://lowpowerlab.com/shop/index.php?_route_=moteinousb
 * example: arduino pro micro (Arduino compatible made by Sparkfun): same as Arduino pro mini but has micro usb onboard
+* example: Arduino Mini Ultra (Arduino compatible with low power consumption): http://www.rocketscream.com/blog/product/mini-ultra-8-mhz-arduino-compatible/
 * should use standard/easy to find battery types (e.g., AAA)
 * should be plug and play: easy to install/configure
 * should be well enclosed, nice to look at
@@ -102,6 +103,9 @@ Controllers
   * siren
   * contrôleur pour volets électriques
 * could be interfaced with Java: http://playground.arduino.cc/Interfacing/Java
+* should be optimized to consume as little power as possible
+  * Arduino narcoleptic library: https://code.google.com/p/narcoleptic/
+  * Arduino low power library: https://github.com/rocketscream/Low-Power
 
 ## Software Back-end
 For the main back-end, we could rely on OpenHAB: http://www.openhab.org/features.html
