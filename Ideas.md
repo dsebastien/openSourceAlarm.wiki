@@ -152,10 +152,13 @@ RFM69HW
 * Breakout boards (to simplify prototyping)
   * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-with-module/
   * http://modtronicsaustralia.com/shop/rfm69hw-breakout-board-bare-pcb-rf-wireless-module/
-* Alertnative for prototyping
+* Alternative for prototyping
   * solder SIL connectors on the RF69HW: https://www.google.be/search?q=sil+connector&tbm=isch
   * use a simple wire for the antenna
 * Can be programmed wirelessly (i.e., use a RFM69HW gateway to update all the network nodes): https://lowpowerlab.com/forum/index.php/topic,597.0.html
+* Its range can be further enhanced by tweaking the bitrate:
+  * https://lowpowerlab.com/forum/index.php/topic,562.0.html
+  * https://lowpowerlab.com/forum/index.php/topic,244.msg1137.html#msg1137
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
