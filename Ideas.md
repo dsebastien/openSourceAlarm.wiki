@@ -155,6 +155,7 @@ RFM69HW
 * Alertnative for prototyping
   * solder SIL connectors on the RF69HW: https://www.google.be/search?q=sil+connector&tbm=isch
   * use a simple wire for the antenna
+* Can be programmed wirelessly (i.e., use a RFM69HW gateway to update all the network nodes): https://lowpowerlab.com/forum/index.php/topic,597.0.html
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
