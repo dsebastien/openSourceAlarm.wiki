@@ -159,6 +159,7 @@ RFM69HW
 * Its range can be further enhanced by tweaking the bitrate:
   * https://lowpowerlab.com/forum/index.php/topic,562.0.html
   * https://lowpowerlab.com/forum/index.php/topic,244.msg1137.html#msg1137
+* There is a fritzing part for it: https://fritzing.googlecode.com/issues/attachment?aid=27530099000&name=rfm69.fzpz&token=ABZ6GAdWJ69NC5aM3jvKtr7UPXyMrfpq-Q%3A1419969229018
 
 nRF24L01
 * http://www.elecrow.com/wiki/index.php?title=Sensor_Node
