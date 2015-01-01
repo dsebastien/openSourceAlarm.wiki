@@ -36,6 +36,11 @@ Depending on the chosen architecture, both might not be incompatible.
   * monitor/control 1-n sensors/actuators
   * alert the central system (e.g., state change, low battery, ...)
   * respond to the central system requests (e.g., current state, battery state, ...)
+* stand-alone gateway
+  * act as.. gateway between the central system and the stand-alone controllers
+  * bonds the wireless & wired (IP) networks together
+  * should cost as little as possible given the limited role in the overall system
+  * Example: Arduino with an ethernet shield or something cheaper like http://www.ebay.com/itm/360821023697
 * plugin system
   * extend the capabilities of the central system (e.g., gsm module)
 * configurable notification system
