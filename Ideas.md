@@ -239,6 +239,7 @@ Sites:
 * Velleman: https://www.velleman.eu/home/?country=be&lang=fr
 * Mantec (Namur) (have all the Velleman catalog parts): http://mantec.be/
 * MBTronics (Brussels): http://eshop.mbtronics.com/
+* ElectroDragon: http://www.electrodragon.com/
 * Hobby electronics: http://hobbycomponents.com/
 * Cotubex: http://www.cotubex.be/electronics
 
