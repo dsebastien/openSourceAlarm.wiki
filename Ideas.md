@@ -321,6 +321,7 @@ We could imagine having a protection module, responsible for protecting the home
 * moteino power saving: https://lowpowerlab.com/forum/index.php/topic,286.0.html
 * similar project: http://hackaday.io/post/7360
 * energy & graphs: http://emoncms.org/
+* http://hackaday.io/project/2519-arduino-anti-theft-alarm-shield
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
