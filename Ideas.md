@@ -212,7 +212,8 @@ Why NodeJS?
 * heavily used by the IoT community
   * ex1: https://www.npmjs.org/browse/keyword/mqtt
   * ex2: https://www.npmjs.org/browse/keyword/iot)
-* lightweight & FAST -> ideal for low-power backend
+* lightweight & FAST -> ideal for a low-power backend
+* can be combined with TypeScript (transpilation to JS) to get type safety
 
 Why Java?
 * used to it
@@ -327,6 +328,15 @@ We could imagine having a protection module, responsible for protecting the home
 * http://hackaday.io/project/2519-arduino-anti-theft-alarm-shield
 * http://www.instructables.com/files/orig/FIA/ND6R/I0NOFU06/FIAND6RI0NOFU06.ino
 * http://www.instructables.com/files/orig/F8U/Q4NS/I0NOFO05/F8UQ4NSI0NOFO05.ino
+* http://micro.arocholl.com/
+* http://www.funcubedongle.com/
+* http://www.ti.com/tool/cc1111emk868-915
+* rfcat: https://bitbucket.org/atlas0fd00m/rfcat
+* http://www.xplmonkey.com/rf.html
+* http://www.hdsdr.de/
+* http://busware.de/tiki-index.php?page=CUL
+* http://geekdistillery.blogspot.it/2012/12/a-cheap-ti-ez430-chronos-watch-to.html
+* https://andrewmohawk.com/2012/09/06/hacking-fixed-key-remotes/
 
 # Laurent's ideas
 Concernant la plateforme, moi ce que je ferais, c’est partir sur une board qui intègre à la fois un système linux embarqué et un arduino ou compatible à coté. Ca permet d’utiliser l’arduino pour interfacer l’alarme avec le monde extérieur (nombre de « zones » minimales à définir) via des entrées optocouplées évidemment…
